@@ -1,10 +1,13 @@
-@"
-backend/.env
-frontend/.env
+# Secrets
 .env
+.env.*
+!.env.example
+
+# Python
 .venv/
-frontend/node_modules/
-frontend/dist/
 __pycache__/
 *.pyc
-"@ | Set-Content .gitignore
+
+# Frontend
+node_modules/
+dist/
